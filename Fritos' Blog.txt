@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Thoughts and Kisses</title>
+</head>
+
+<style>
+/*CSS rule set using curly braces*/
+body {
+	background-image:url('screensaver.png');
+	background-repeat: no-repeat;
+	background-size: 1920px 1080px;
+	
+	margin-top: 65px;
+	margin-left: 250px;
+	margin-right: 250px;
+	}
+
+#hatdrag {
+  	position: absolute;
+	z-index: 9;
+  	cursor: move;
+	}
+}
+</style>
+<body>
+
+<h1 style= "text-align:center;
+	font-family:helvetica;
+	color:Tomato;
+	
+	background-color: #d1e231;
+	border: 1px;
+	padding: 5px;
+	
+	font-size:300%;">Fritos' Blog</h1>
+
+<p style="font-family:Arial;
+	font-weight:bold;">August 16, 2025 </p>
+
+<p title="secret text!! Wowie!!" style="font-family:Arial;">meow meow bird meow mow flashbacksmeow mow mew grrr meow meow mouse meow meow prrr mow nya meow god damn it mow moew meow meow meow!!
+<br>
+<a href="https://www.youtube.com/watch?v=moFB-j5iY2E&ab_channel=hahaha"> Video of Cat Even Worse at Catching Than Me </a>
+</p>
+
+<div id="hatdrag";> <img src="cowboyhat.png" height="80px"> </div>
+
+<p style="text-indent: 59px; margin-top: 100px";> ꜛꜛ Put me on the cat!!</p>
+
+<marquee behavior="alternate"; direction="left";><img src="cat Background Removed.png" width="auto" height="200" alt="Cat"/></marquee>
+
+</body>
+
+<script>
+//Make the DIV element draggagle:
+dragElement(document.getElementById("hatdrag"));
+
+function dragElement(elmnt) {
+  var pos1 = 0, pos2 = 0, pos3 = 0, pos4 = 0;
+  if (document.getElementById(elmnt.id + "header")) {
+    /* if present, the header is where you move the DIV from:*/
+    document.getElementById(elmnt.id + "header").onmousedown = dragMouseDown;
+  } else {
+    /* otherwise, move the DIV from anywhere inside the DIV:*/
+    elmnt.onmousedown = dragMouseDown;
+  }
+
+  function dragMouseDown(e) {
+    e = e || window.event;
+    e.preventDefault();
+    // get the mouse cursor position at startup:
+    pos3 = e.clientX;
+    pos4 = e.clientY;
+    document.onmouseup = closeDragElement;
+    // call a function whenever the cursor moves:
+    document.onmousemove = elementDrag;
+  }
+
+  function elementDrag(e) {
+    e = e || window.event;
+    e.preventDefault();
+    // calculate the new cursor position:
+    pos1 = pos3 - e.clientX;
+    pos2 = pos4 - e.clientY;
+    pos3 = e.clientX;
+    pos4 = e.clientY;
+    // set the element's new position:
+    elmnt.style.top = (elmnt.offsetTop - pos2) + "px";
+    elmnt.style.left = (elmnt.offsetLeft - pos1) + "px";
+  }
+
+  function closeDragElement() {
+    /* stop moving when mouse button is released:*/
+    document.onmouseup = null;
+    document.onmousemove = null;
+  }
+}
+</script>
+
+</html>
