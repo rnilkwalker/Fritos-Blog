@@ -12,8 +12,8 @@ body {
 	background-size: 1920px 1080px;
 	
 	margin-top: 65px;
-	margin-left: 250px;
-	margin-right: 250px;
+	margin-left: 220px;
+	margin-right: 220px;"
 	}
 
 #hatdrag {
@@ -21,7 +21,8 @@ body {
 	z-index: 9;
   	cursor: move;
 	}
-}
+
+
 </style>
 <body>
 
@@ -33,23 +34,31 @@ body {
 	border: 1px;
 	padding: 5px;
 	
-	font-size:300%;">Fritos' Blog</h1>
+	margin-top: 65px;
+	margin-left: 340px;
+	margin-right: 340px;	
 
-<p style="font-family:Arial;
-	font-weight:bold;">August 16, 2025 </p>
+	font-size:300%;">Fritos' Blog
+</h1>
 
-<p title="secret text!! Wowie!!" style="font-family:Arial;">meow meow bird meow mow flashbacksmeow mow mew grrr meow meow mouse meow meow prrr mow nya meow god damn it mow moew meow meow meow!!
-<br>
-<a href="https://www.youtube.com/watch?v=moFB-j5iY2E&ab_channel=hahaha"> Video of Cat Even Worse at Catching Than Me </a>
-</p>
+<div style=" font-family: Arial;
+		font-weight: bold;">
 
-<div id="hatdrag";> <img src="cowboyhat.png" height="80px"> </div>
+<p title="secret text!! Wowie!!"> August 16, 2025 
+  <p>meow meow bird meow mow flashbacksmeow mow mew grrr meow meow mouse meow meow prrr mow nya meow god damn it mow moew meow meow meow!!</p>
 
-<p style="text-indent: 59px; margin-top: 100px";> ꜛꜛ Put me on the cat!!</p>
+<p> <a href="https://www.youtube.com/watch?v=moFB-j5iY2E&ab_channel=hahaha"> Video of Cat Even Worse at Catching Than Me </a> </p>
+
+<p> <div id="hatdrag";> <img src="cowboyhat.png" height="80px"> </div> </p>
+
+<p style="text-indent: 59px; margin-top: 100px";	> ꜛꜛ Put me on the cat!!</p>
+
 
 <marquee behavior="alternate"; direction="left";><img src="cat Background Removed.png" width="auto" height="200" alt="Cat"/></marquee>
 
 </body>
+
+
 
 <script>
 //Make the DIV element draggagle:
